@@ -1,7 +1,7 @@
 import sys
 from time import time
 from polyomino import Polyomino
-from board import Board, PolyominoBoardPlacement
+from board import Board
 from coversolver import make_incidence_matrix
 from copy import deepcopy
 
