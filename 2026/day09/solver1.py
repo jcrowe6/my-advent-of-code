@@ -121,7 +121,7 @@ while changed_in_pass:
 
 # pboard()
 board = deEdgeBoard(board)
-pboard()
+# pboard()
 
 trace_to_base = {"|": 2, "-": 3, "F": 5, "7": 7, "L": 11, "J": 13}
 
